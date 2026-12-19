@@ -1,6 +1,6 @@
 # Tech Finder 
 
-A simple React + Vite frontend modeled after the Movie Explorer project.
+A React + Vite frontend 
 
 ## How to Run
 
