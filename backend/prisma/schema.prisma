@@ -1,0 +1,27 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+// Get a free hosted Postgres database in seconds: `npx create-db`
+
+generator client {
+  provider = "prisma-client-js"
+  output   = "../generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model SavedDeal {
+  id           Int      @id @default(autoincrement())
+  productId    String   @unique
+  name         String
+  category     String?
+  image        String?
+  url          String?
+  regularPrice Float
+  salePrice    Float
+  targetPrice  Float?
+  notes        String?
+  createdAt    DateTime @default(now())
+}
